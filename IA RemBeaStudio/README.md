@@ -46,6 +46,15 @@ el nombre que muestre `ollama list`.
 Los precios y datos de contacto de RemBeaStudio siguen pendientes en
 `Conocimiento.txt`; complétalos allí para que SHAU pueda informar esos datos.
 
+## Voz
+
+SHAU reproduce sus respuestas por el altavoz de Windows. Puedes usar:
+
+- `/voz on`: activa la voz.
+- `/voz off`: desactiva la voz.
+- `/voz probar`: reproduce una frase de prueba.
+- `/voz estado`: muestra si la voz está activa.
+
 ## Pruebas
 
 Ejecuta las pruebas incluidas desde esta carpeta:
